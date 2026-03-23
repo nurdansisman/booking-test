@@ -1,0 +1,7 @@
+{
+  "name": "operater-booking-test",
+  "private": true,
+  "workspaces": [
+    "apps/*"
+  ]
+}
