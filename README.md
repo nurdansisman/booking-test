@@ -4,9 +4,13 @@ It features a decoupled architecture with a Next.js frontend and a NestJS backen
 
 **Tech Stack Requirements**
 **Frontend:** Next.js (App Router), TypeScript, TailwindCSS.
+
 **Backend:** NestJS (Node.js framework), TypeScript.
+
 **Validation:** Zod (shared schemas for consistent frontend/backend validation).
+
 **Database:** PostgreSQL via Drizzle ORM.
+
 **Infrastructure:** Docker Compose for database orchestration
 
 **Project Structure**
